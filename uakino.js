@@ -2461,7 +2461,7 @@ function _asyncToGenerator(n) { return function () { var t = this, e = arguments
     var VERSION = "b61ee4f";
     var SUPPORT = {"bot":"UAFreshsupp_bot","donate":""};
     if (!SUPPORT || _typeof(SUPPORT) !== 'object') SUPPORT = {};
-    var SUB = {"mode":"on","bot":"UafreshpayBot","price":50,"approx":"≈1$","days":30,"plans":[{"days":30,"price":50,"approx":"≈1$"},{"days":60,"price":100,"approx":"≈2$"}],"devices":3,"test":[]};
+    var SUB = {"mode":"off","bot":"UafreshpayBot","price":50,"approx":"≈1$","days":30,"plans":[{"days":30,"price":50,"approx":"≈1$"},{"days":60,"price":100,"approx":"≈2$"}],"devices":3,"test":[]};
     if (!SUB || _typeof(SUB) !== 'object') SUB = {
       mode: 'off'
     };
